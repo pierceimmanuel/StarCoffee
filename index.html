@@ -3,7 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Star Coffee | Kehangatan di Setiap Cangkir</title>
+    <title>Star Coffee Cilacap | Kehangatan di Alun-Alun</title>
+    
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
@@ -12,230 +13,197 @@
     <style>
         body { font-family: 'Montserrat', sans-serif; background-color: #fdfaf7; color: #1B3022; }
         h1, h2, h3 { font-family: 'Playfair Display', serif; }
+        
+        /* Custom Colors */
         .bg-forest { background-color: #1B3022; }
         .text-forest { color: #1B3022; }
-        .bg-coffee { background-color: #4B3832; }
-        .text-coffee { color: #4B3832; }
+        .text-wood { color: #D7BA89; }
+        .bg-wood { background-color: #D7BA89; }
         .border-wood { border-color: #D7BA89; }
-        
-        /* Wood Texture Background */
+
+        /* Texture & Hero */
         .wood-texture {
             background-image: url('https://www.transparenttextures.com/patterns/wood-pattern.png');
         }
 
         .hero-gradient {
             background: linear-gradient(rgba(27, 48, 34, 0.7), rgba(27, 48, 34, 0.7)), 
-                        url('https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+                        url('https://images.unsplash.com/photo-1447933601403-0c6688de566e?q=80&w=1600&auto=format&fit=crop');
             background-size: cover;
             background-position: center;
-            background-attachment: fixed; /* Efek Parallax Ringan */
+            background-attachment: fixed;
         }
 
         .nav-scrolled {
             background-color: rgba(27, 48, 34, 0.95) !important;
             backdrop-filter: blur(10px);
-            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+            padding-top: 0.75rem !important;
+            padding-bottom: 0.75rem !important;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.2);
         }
 
-        /* Animasi Custom: Floating (Melayang) */
+        /* Animasi Custom */
         @keyframes float {
-            0% { transform: translateY(0px); }
-            50% { transform: translateY(-10px); }
-            100% { transform: translateY(0px); }
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-15px); }
         }
-        .animate-float {
-            animation: float 3s ease-in-out infinite;
-        }
+        .animate-float { animation: float 4s ease-in-out infinite; }
 
-        /* Hover Effect untuk Menu Card */
-        .menu-card:hover img {
-            transform: scale(1.1) rotate(2deg);
-        }
+        .image-zoom:hover img { transform: scale(1.1); }
     </style>
 </head>
 <body class="overflow-x-hidden">
 
     <nav id="navbar" class="fixed w-full z-50 transition-all duration-500 py-6 px-6 md:px-12 flex justify-between items-center text-white">
-        <div class="text-2xl font-bold tracking-tighter hover:text-[#D7BA89] cursor-pointer transition">
-            STAR<span class="text-[#D7BA89]">COFFEE.</span>
+        <div class="text-2xl font-bold tracking-tighter">
+            STAR<span class="text-wood">COFFEE.</span>
         </div>
         <div class="hidden md:flex space-x-8 font-light text-sm tracking-widest uppercase">
-            <a href="#about" class="group transition duration-300">
-                About <span class="block max-w-0 group-hover:max-w-full transition-all duration-500 h-0.5 bg-[#D7BA89]"></span>
-            </a>
-            <a href="#menu" class="group transition duration-300">
-                Menu <span class="block max-w-0 group-hover:max-w-full transition-all duration-500 h-0.5 bg-[#D7BA89]"></span>
-            </a>
-            <a href="#gallery" class="group transition duration-300">
-                Gallery <span class="block max-w-0 group-hover:max-w-full transition-all duration-500 h-0.5 bg-[#D7BA89]"></span>
-            </a>
-            <a href="#contact" class="group transition duration-300">
-                Contact <span class="block max-w-0 group-hover:max-w-full transition-all duration-500 h-0.5 bg-[#D7BA89]"></span>
-            </a>
+            <a href="#about" class="hover:text-wood transition">About</a>
+            <a href="#menu" class="hover:text-wood transition">Menu</a>
+            <a href="#gallery" class="hover:text-wood transition">Gallery</a>
+            <a href="#contact" class="hover:text-wood transition">Contact</a>
         </div>
-        <button class="md:hidden text-2xl hover:text-[#D7BA89] transition"><i class="fa-solid fa-bars"></i></button>
+        <button class="md:hidden text-2xl"><i class="fa-solid fa-bars"></i></button>
     </nav>
 
     <section class="hero-gradient h-screen flex items-center justify-center text-center text-white px-4">
         <div data-aos="zoom-out" data-aos-duration="2000">
-            <p class="uppercase tracking-[0.5em] mb-4 text-xs md:text-sm opacity-80" data-aos="fade-up" data-aos-delay="300">Authentic Rustic Experience</p>
-            <h1 class="text-5xl md:text-8xl mb-6 leading-tight" data-aos="fade-up" data-aos-delay="500">
+            <p class="uppercase tracking-[0.5em] mb-4 text-xs md:text-sm text-wood" data-aos="fade-up">Premium Rustic Coffee House</p>
+            <h1 class="text-5xl md:text-8xl mb-8 leading-tight">
                 Nikmati Kehangatan <br> 
-                <span class="italic text-[#D7BA89] inline-block animate-float">di Setiap Cangkir</span>
+                <span class="italic text-wood inline-block animate-float">Di Setiap Cangkir</span>
             </h1>
-            <div data-aos="fade-up" data-aos-delay="800">
-                <a href="https://wa.me/628123456789" target="_blank" class="inline-block bg-[#D7BA89] text-[#1B3022] px-10 py-4 rounded-full font-bold uppercase tracking-wider hover:bg-white transition-all transform hover:scale-110 shadow-2xl active:scale-95">
+            <div data-aos="fade-up" data-aos-delay="500">
+                <a href="https://wa.me/628123456789" target="_blank" class="inline-block bg-wood text-forest px-10 py-4 rounded-full font-bold uppercase tracking-wider hover:bg-white transition-all transform hover:scale-110 shadow-2xl">
                     <i class="fa-brands fa-whatsapp mr-2"></i> Pesan Sekarang
                 </a>
             </div>
         </div>
     </section>
 
-    <section id="about" class="py-32 px-6 md:px-20 wood-texture bg-[#fdfaf7] overflow-hidden">
+    <section id="about" class="py-24 px-6 md:px-20 wood-texture bg-[#fdfaf7]">
         <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-16 items-center">
-            <div class="relative" data-aos="fade-right" data-aos-duration="1200">
+            <div class="relative" data-aos="fade-right">
                 <div class="overflow-hidden rounded-lg shadow-2xl">
-                    <img src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Coffee beans" class="hover:scale-105 transition duration-700">
+                    <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=800&auto=format&fit=crop" alt="Coffee beans" class="transition duration-700 hover:scale-105">
                 </div>
-                <div class="absolute -bottom-6 -right-6 w-48 h-48 border-8 border-wood -z-10 hidden md:block animate-pulse"></div>
+                <div class="absolute -bottom-6 -right-6 w-48 h-48 border-8 border-wood -z-10 hidden md:block"></div>
             </div>
-            <div data-aos="fade-left" data-aos-duration="1200">
-                <h2 class="text-4xl md:text-5xl mb-6 text-forest">Cerita di Balik <br> Biji Kopi Kami</h2>
-                <div class="w-20 h-1 bg-coffee mb-8 transition-all duration-1000 origin-left" data-aos="width-grow"></div>
+            <div data-aos="fade-left">
+                <h2 class="text-4xl md:text-5xl mb-6 text-forest">Kehangatan di <br> Jantung Kota</h2>
+                <div class="w-20 h-1 bg-forest mb-8"></div>
                 <p class="text-gray-700 leading-relaxed mb-6 text-lg">
-                    Di Star Coffee, kami percaya bahwa kopi yang sempurna dimulai dari kedekatan dengan alam. Menggunakan biji pilihan dari petani lokal yang diproses dengan metode tradisional.
+                    Berlokasi tepat di kawasan strategis Alun-Alun Cilacap, Star Coffee hadir sebagai pelarian sejenak dari hiruk pikuk kota. Kami memadukan konsep <i>rustic wood</i> dengan aroma kopi pilihan untuk menciptakan suasana yang tak terlupakan.
                 </p>
-                <p class="text-gray-700 leading-relaxed italic border-l-4 border-wood pl-6 py-2 bg-white/50 shadow-sm rounded-r-lg">
-                    "Suasana hangat dengan interior kayu rustic kami dirancang untuk menjadi rumah kedua bagi jiwa-jiwa yang mencari inspirasi."
+                <p class="text-gray-700 leading-relaxed italic border-l-4 border-wood pl-6">
+                    "Tempat di mana setiap tetes kopi menceritakan kisah tentang kenyamanan dan ketenangan."
                 </p>
             </div>
         </div>
     </section>
 
-    <section id="menu" class="py-32 bg-forest text-white">
+    <section id="menu" class="py-24 bg-forest text-white">
         <div class="container mx-auto px-6 text-center">
             <h2 class="text-4xl md:text-5xl mb-4" data-aos="fade-down">Menu Andalan</h2>
-            <p class="text-[#D7BA89] mb-16 tracking-widest uppercase text-sm" data-aos="fade-up">Pilihan terbaik untuk hari Anda</p>
-            
+            <p class="text-wood mb-16 uppercase tracking-widest text-sm">Terbaik dari Barista Kami</p>
             <div class="grid md:grid-cols-3 gap-12">
-                <div class="menu-card group cursor-pointer" data-aos="fade-up" data-aos-delay="100">
-                    <div class="overflow-hidden rounded-2xl mb-6 shadow-2xl border-2 border-wood/30">
-                        <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?auto=format&fit=crop&w=600&q=80" class="w-full h-80 object-cover transition duration-500">
+                <div class="group cursor-pointer" data-aos="fade-up" data-aos-delay="100">
+                    <div class="overflow-hidden rounded-2xl mb-6 border-2 border-wood/30 shadow-xl">
+                        <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?q=80&w=600&auto=format&fit=crop" class="w-full h-80 object-cover group-hover:scale-110 transition duration-500">
                     </div>
-                    <h3 class="text-2xl mb-2 group-hover:text-[#D7BA89] transition">Signature Forest Latte</h3>
-                    <p class="text-[#D7BA89] font-bold text-xl">Rp 35.000</p>
+                    <h3 class="text-2xl mb-2">Signature Cilacap Latte</h3>
+                    <p class="text-wood font-bold text-xl">Rp 35.000</p>
                 </div>
-                <div class="menu-card group cursor-pointer" data-aos="fade-up" data-aos-delay="300">
-                    <div class="overflow-hidden rounded-2xl mb-6 shadow-2xl border-2 border-wood/30">
-                        <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80" class="w-full h-80 object-cover transition duration-500">
+                <div class="group cursor-pointer" data-aos="fade-up" data-aos-delay="300">
+                    <div class="overflow-hidden rounded-2xl mb-6 border-2 border-wood/30 shadow-xl">
+                        <img src="img.htm" class="w-full h-80 object-cover group-hover:scale-110 transition duration-500">
                     </div>
-                    <h3 class="text-2xl mb-2 group-hover:text-[#D7BA89] transition">Rustic Black Coffee</h3>
-                    <p class="text-[#D7BA89] font-bold text-xl">Rp 25.000</p>
+                    <h3 class="text-2xl mb-2">Rustic Americano</h3>
+                    <p class="text-wood font-bold text-xl">Rp 25.000</p>
                 </div>
-                <div class="menu-card group cursor-pointer" data-aos="fade-up" data-aos-delay="500">
-                    <div class="overflow-hidden rounded-2xl mb-6 shadow-2xl border-2 border-wood/30">
-                        <img src="https://images.unsplash.com/photo-1572286258217-40142c1c6a70?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80" class="w-full h-80 object-cover transition duration-500">
+                <div class="group cursor-pointer" data-aos="fade-up" data-aos-delay="500">
+                    <div class="overflow-hidden rounded-2xl mb-6 border-2 border-wood/30 shadow-xl">
+                        <img src="https://images.unsplash.com/photo-1572286258217-40142c1c6a70?q=80&w=600&auto=format&fit=crop" class="w-full h-80 object-cover group-hover:scale-110 transition duration-500">
                     </div>
-                    <h3 class="text-2xl mb-2 group-hover:text-[#D7BA89] transition">Woody Cinnamon</h3>
-                    <p class="text-[#D7BA89] font-bold text-xl">Rp 32.000</p>
+                    <h3 class="text-2xl mb-2">Caramel Macchiato</h3>
+                    <p class="text-wood font-bold text-xl">Rp 32.000</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <section id="gallery" class="py-32 px-4 bg-[#fdfaf7]">
-        <div class="text-center mb-16">
-            <h2 class="text-4xl md:text-5xl text-forest" data-aos="zoom-in">Suasana Kami</h2>
-        </div>
+    <section id="gallery" class="py-24 px-4 bg-[#fdfaf7]">
+        <h2 class="text-4xl md:text-5xl text-center text-forest mb-16" data-aos="zoom-in">Suasana Kami</h2>
         <div class="grid grid-cols-2 md:grid-cols-4 gap-4 max-w-7xl mx-auto">
-            <div class="overflow-hidden rounded-lg shadow-lg" data-aos="flip-left" data-aos-delay="100">
-                <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=500&q=80" class="h-64 w-full object-cover hover:scale-110 transition duration-700 cursor-zoom-in">
-            </div>
-            <div class="overflow-hidden rounded-lg shadow-lg" data-aos="flip-left" data-aos-delay="200">
-                <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=500&q=80" class="h-64 w-full object-cover hover:scale-110 transition duration-700 cursor-zoom-in">
-            </div>
-            <div class="overflow-hidden rounded-lg shadow-lg" data-aos="flip-left" data-aos-delay="300">
-                <img src="https://images.unsplash.com/photo-1507133750040-4a8f57021571?auto=format&fit=crop&w=500&q=80" class="h-64 w-full object-cover hover:scale-110 transition duration-700 cursor-zoom-in">
-            </div>
-            <div class="overflow-hidden rounded-lg shadow-lg" data-aos="flip-left" data-aos-delay="400">
-                <img src="https://images.unsplash.com/photo-1453614512568-c4024d13c247?auto=format&fit=crop&w=500&q=80" class="h-64 w-full object-cover hover:scale-110 transition duration-700 cursor-zoom-in">
-            </div>
+            <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?q=80&w=500" class="h-64 w-full object-cover rounded shadow group hover:opacity-80 transition cursor-pointer" data-aos="flip-right">
+            <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?q=80&w=500" class="h-64 w-full object-cover rounded shadow transition cursor-pointer" data-aos="flip-right" data-aos-delay="100">
+            <img src="https://images.unsplash.com/photo-1507133750040-4a8f57021571?q=80&w=500" class="h-64 w-full object-cover rounded shadow transition cursor-pointer" data-aos="flip-right" data-aos-delay="200">
+            <img src="https://images.unsplash.com/photo-1453614512568-c4024d13c247?q=80&w=500" class="h-64 w-full object-cover rounded shadow transition cursor-pointer" data-aos="flip-right" data-aos-delay="300">
         </div>
     </section>
 
-    <section id="contact" class="py-32 bg-[#4B3832] text-white overflow-hidden relative">
-        <div class="container mx-auto px-6 relative z-10">
-            <div class="grid md:grid-cols-2 gap-16 items-center">
+    <section id="contact" class="py-24 bg-[#4B3832] text-white">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
                 <div data-aos="fade-right">
-                    <h2 class="text-5xl mb-8">Kunjungi Kami</h2>
-                    <div class="space-y-8">
-                        <div class="flex items-start group">
-                            <div class="w-12 h-12 bg-forest flex items-center justify-center rounded-full mr-4 group-hover:bg-[#D7BA89] transition duration-500">
-                                <i class="fa-solid fa-location-dot text-[#D7BA89] group-hover:text-forest"></i>
-                            </div>
-                            <p class="text-lg">Jl. Hutan Pinus No. 123, <br> Bandung, Jawa Barat</p>
+                    <h2 class="text-4xl mb-8">Lokasi Kami</h2>
+                    <div class="space-y-6">
+                        <div class="flex items-start">
+                            <i class="fa-solid fa-location-dot mt-1 text-wood mr-4 text-xl"></i>
+                            <p>Kawasan Alun-Alun Cilacap, <br> Kec. Cilacap Tengah, Jawa Tengah</p>
                         </div>
-                        <div class="flex items-start group">
-                            <div class="w-12 h-12 bg-forest flex items-center justify-center rounded-full mr-4 group-hover:bg-[#D7BA89] transition duration-500">
-                                <i class="fa-solid fa-clock text-[#D7BA89] group-hover:text-forest"></i>
-                            </div>
+                        <div class="flex items-start">
+                            <i class="fa-solid fa-clock mt-1 text-wood mr-4 text-xl"></i>
                             <div>
-                                <p class="font-bold text-[#D7BA89]">Jam Operasional:</p>
-                                <p>Senin - Jumat: 09:00 - 22:00</p>
-                                <p>Sabtu - Minggu: 08:00 - 23:00</p>
+                                <p class="font-bold">Buka Setiap Hari:</p>
+                                <p>09:00 - 23:00 WIB</p>
                             </div>
                         </div>
                         <div class="pt-6">
-                            <a href="https://wa.me/628123456789" class="group inline-flex items-center bg-forest border-2 border-wood text-white px-8 py-4 rounded-full hover:bg-[#D7BA89] hover:text-forest transition duration-500 overflow-hidden relative">
-                                <span class="relative z-10">Hubungi via WhatsApp</span>
-                                <i class="fa-brands fa-whatsapp ml-3 relative z-10"></i>
+                            <a href="https://wa.me/628123456789" class="bg-forest border border-wood text-white px-8 py-3 rounded-full hover:bg-wood hover:text-forest transition inline-block">
+                                Hubungi Kami
                             </a>
                         </div>
                     </div>
                 </div>
-                <div class="rounded-3xl overflow-hidden shadow-2xl h-96 relative group" data-aos="zoom-in-left">
+                <div class="rounded-3xl overflow-hidden shadow-2xl h-96" data-aos="zoom-in">
                     <iframe 
-                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15843.06584218321!2d107.619122!3d-6.89148!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNsKwNTMnMjkuNCJTIDEwN8KwMzcnMDguOCJF!5e0!3m2!1sen!2sid!4v1625000000000" 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3954.213217273!2d109.0142!3d-7.72!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e650c8680183f3d%3A0xc392095818987b14!2sAlun-Alun%20Cilacap!5e0!3m2!1sid!2sid!4v1700000000000!5m2!1sid!2sid" 
                         width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy">
                     </iframe>
-                    <div class="absolute inset-0 bg-forest/20 pointer-events-none group-hover:bg-transparent transition duration-700"></div>
                 </div>
             </div>
         </div>
     </section>
 
     <footer class="py-12 bg-[#1B3022] text-center text-white/50 text-sm border-t border-white/5">
-        <div class="flex justify-center space-x-6 mb-6 text-xl text-[#D7BA89]">
+        <div class="flex justify-center space-x-6 mb-8 text-xl text-wood">
             <a href="#" class="hover:text-white transition transform hover:scale-125"><i class="fa-brands fa-instagram"></i></a>
-            <a href="#" class="hover:text-white transition transform hover:scale-125"><i class="fa-brands fa-facebook"></i></a>
             <a href="#" class="hover:text-white transition transform hover:scale-125"><i class="fa-brands fa-tiktok"></i></a>
         </div>
-        <p>© 2026 Star Coffee. Crafted with <i class="fa-solid fa-heart text-red-800 animate-pulse"></i> & Caffeine.</p>
+        <p>© 2026 Star Coffee Cilacap. Crafted with <i class="fa-solid fa-heart text-red-900 animate-pulse"></i></p>
     </footer>
 
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
     <script>
-        // Initialize AOS dengan pengaturan agar animasi muncul terus (loop)
+        // Inisialisasi AOS agar Looping saat di-scroll atas/bawah
         AOS.init({
             duration: 1000,
-            once: false, // PENTING: Set ke false agar animasi jalan lagi saat scroll ke atas/bawah
-            mirror: true, // Memungkinkan animasi terjadi saat elemen melewati layar (scroll naik/turun)
-            offset: 120,
-            easing: 'ease-in-out-sine'
+            once: false, // Animasi muncul berkali-kali
+            mirror: true, // Animasi dipicu saat scroll balik ke atas
+            offset: 100
         });
 
-        // Navbar Scroll Effect
+        // Efek Navbar saat Scroll
         window.addEventListener('scroll', function() {
             const navbar = document.getElementById('navbar');
-            if (window.scrollY > 100) {
-                navbar.classList.add('nav-scrolled', 'py-3');
-                navbar.classList.remove('py-6');
+            if (window.scrollY > 50) {
+                navbar.classList.add('nav-scrolled');
             } else {
-                navbar.classList.remove('nav-scrolled', 'py-3');
-                navbar.classList.add('py-6');
+                navbar.classList.remove('nav-scrolled');
             }
         });
     </script>
 </body>
-
 </html>
