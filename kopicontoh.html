@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Star Coffee | Kehangatan di Setiap Cangkir</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <style>
+        body { font-family: 'Montserrat', sans-serif; background-color: #fdfaf7; color: #1B3022; }
+        h1, h2, h3 { font-family: 'Playfair Display', serif; }
+        .bg-forest { background-color: #1B3022; }
+        .text-forest { color: #1B3022; }
+        .bg-coffee { background-color: #4B3832; }
+        .text-coffee { color: #4B3832; }
+        .border-wood { border-color: #D7BA89; }
+        
+        /* Wood Texture Background */
+        .wood-texture {
+            background-image: url('https://www.transparenttextures.com/patterns/wood-pattern.png');
+        }
+
+        .hero-gradient {
+            background: linear-gradient(rgba(27, 48, 34, 0.7), rgba(27, 48, 34, 0.7)), 
+                        url('https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed; /* Efek Parallax Ringan */
+        }
+
+        .nav-scrolled {
+            background-color: rgba(27, 48, 34, 0.95) !important;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+        }
+
+        /* Animasi Custom: Floating (Melayang) */
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0px); }
+        }
+        .animate-float {
+            animation: float 3s ease-in-out infinite;
+        }
+
+        /* Hover Effect untuk Menu Card */
+        .menu-card:hover img {
+            transform: scale(1.1) rotate(2deg);
+        }
+    </style>
+</head>
+<body class="overflow-x-hidden">
+
+    <nav id="navbar" class="fixed w-full z-50 transition-all duration-500 py-6 px-6 md:px-12 flex justify-between items-center text-white">
+        <div class="text-2xl font-bold tracking-tighter hover:text-[#D7BA89] cursor-pointer transition">
+            STAR<span class="text-[#D7BA89]">COFFEE.</span>
+        </div>
+        <div class="hidden md:flex space-x-8 font-light text-sm tracking-widest uppercase">
+            <a href="#about" class="group transition duration-300">
+                About <span class="block max-w-0 group-hover:max-w-full transition-all duration-500 h-0.5 bg-[#D7BA89]"></span>
+            </a>
+            <a href="#menu" class="group transition duration-300">
+                Menu <span class="block max-w-0 group-hover:max-w-full transition-all duration-500 h-0.5 bg-[#D7BA89]"></span>
+            </a>
+            <a href="#gallery" class="group transition duration-300">
+                Gallery <span class="block max-w-0 group-hover:max-w-full transition-all duration-500 h-0.5 bg-[#D7BA89]"></span>
+            </a>
+            <a href="#contact" class="group transition duration-300">
+                Contact <span class="block max-w-0 group-hover:max-w-full transition-all duration-500 h-0.5 bg-[#D7BA89]"></span>
+            </a>
+        </div>
+        <button class="md:hidden text-2xl hover:text-[#D7BA89] transition"><i class="fa-solid fa-bars"></i></button>
+    </nav>
+
+    <section class="hero-gradient h-screen flex items-center justify-center text-center text-white px-4">
+        <div data-aos="zoom-out" data-aos-duration="2000">
+            <p class="uppercase tracking-[0.5em] mb-4 text-xs md:text-sm opacity-80" data-aos="fade-up" data-aos-delay="300">Authentic Rustic Experience</p>
+            <h1 class="text-5xl md:text-8xl mb-6 leading-tight" data-aos="fade-up" data-aos-delay="500">
+                Nikmati Kehangatan <br> 
+                <span class="italic text-[#D7BA89] inline-block animate-float">di Setiap Cangkir</span>
+            </h1>
+            <div data-aos="fade-up" data-aos-delay="800">
+                <a href="https://wa.me/628123456789" target="_blank" class="inline-block bg-[#D7BA89] text-[#1B3022] px-10 py-4 rounded-full font-bold uppercase tracking-wider hover:bg-white transition-all transform hover:scale-110 shadow-2xl active:scale-95">
+                    <i class="fa-brands fa-whatsapp mr-2"></i> Pesan Sekarang
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-32 px-6 md:px-20 wood-texture bg-[#fdfaf7] overflow-hidden">
+        <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-16 items-center">
+            <div class="relative" data-aos="fade-right" data-aos-duration="1200">
+                <div class="overflow-hidden rounded-lg shadow-2xl">
+                    <img src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Coffee beans" class="hover:scale-105 transition duration-700">
+                </div>
+                <div class="absolute -bottom-6 -right-6 w-48 h-48 border-8 border-wood -z-10 hidden md:block animate-pulse"></div>
+            </div>
+            <div data-aos="fade-left" data-aos-duration="1200">
+                <h2 class="text-4xl md:text-5xl mb-6 text-forest">Cerita di Balik <br> Biji Kopi Kami</h2>
+                <div class="w-20 h-1 bg-coffee mb-8 transition-all duration-1000 origin-left" data-aos="width-grow"></div>
+                <p class="text-gray-700 leading-relaxed mb-6 text-lg">
+                    Di Star Coffee, kami percaya bahwa kopi yang sempurna dimulai dari kedekatan dengan alam. Menggunakan biji pilihan dari petani lokal yang diproses dengan metode tradisional.
+                </p>
+                <p class="text-gray-700 leading-relaxed italic border-l-4 border-wood pl-6 py-2 bg-white/50 shadow-sm rounded-r-lg">
+                    "Suasana hangat dengan interior kayu rustic kami dirancang untuk menjadi rumah kedua bagi jiwa-jiwa yang mencari inspirasi."
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section id="menu" class="py-32 bg-forest text-white">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-4xl md:text-5xl mb-4" data-aos="fade-down">Menu Andalan</h2>
+            <p class="text-[#D7BA89] mb-16 tracking-widest uppercase text-sm" data-aos="fade-up">Pilihan terbaik untuk hari Anda</p>
+            
+            <div class="grid md:grid-cols-3 gap-12">
+                <div class="menu-card group cursor-pointer" data-aos="fade-up" data-aos-delay="100">
+                    <div class="overflow-hidden rounded-2xl mb-6 shadow-2xl border-2 border-wood/30">
+                        <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?auto=format&fit=crop&w=600&q=80" class="w-full h-80 object-cover transition duration-500">
+                    </div>
+                    <h3 class="text-2xl mb-2 group-hover:text-[#D7BA89] transition">Signature Forest Latte</h3>
+                    <p class="text-[#D7BA89] font-bold text-xl">Rp 35.000</p>
+                </div>
+                <div class="menu-card group cursor-pointer" data-aos="fade-up" data-aos-delay="300">
+                    <div class="overflow-hidden rounded-2xl mb-6 shadow-2xl border-2 border-wood/30">
+                        <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80" class="w-full h-80 object-cover transition duration-500">
+                    </div>
+                    <h3 class="text-2xl mb-2 group-hover:text-[#D7BA89] transition">Rustic Black Coffee</h3>
+                    <p class="text-[#D7BA89] font-bold text-xl">Rp 25.000</p>
+                </div>
+                <div class="menu-card group cursor-pointer" data-aos="fade-up" data-aos-delay="500">
+                    <div class="overflow-hidden rounded-2xl mb-6 shadow-2xl border-2 border-wood/30">
+                        <img src="https://images.unsplash.com/photo-1572286258217-40142c1c6a70?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80" class="w-full h-80 object-cover transition duration-500">
+                    </div>
+                    <h3 class="text-2xl mb-2 group-hover:text-[#D7BA89] transition">Woody Cinnamon</h3>
+                    <p class="text-[#D7BA89] font-bold text-xl">Rp 32.000</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery" class="py-32 px-4 bg-[#fdfaf7]">
+        <div class="text-center mb-16">
+            <h2 class="text-4xl md:text-5xl text-forest" data-aos="zoom-in">Suasana Kami</h2>
+        </div>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4 max-w-7xl mx-auto">
+            <div class="overflow-hidden rounded-lg shadow-lg" data-aos="flip-left" data-aos-delay="100">
+                <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=500&q=80" class="h-64 w-full object-cover hover:scale-110 transition duration-700 cursor-zoom-in">
+            </div>
+            <div class="overflow-hidden rounded-lg shadow-lg" data-aos="flip-left" data-aos-delay="200">
+                <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=500&q=80" class="h-64 w-full object-cover hover:scale-110 transition duration-700 cursor-zoom-in">
+            </div>
+            <div class="overflow-hidden rounded-lg shadow-lg" data-aos="flip-left" data-aos-delay="300">
+                <img src="https://images.unsplash.com/photo-1507133750040-4a8f57021571?auto=format&fit=crop&w=500&q=80" class="h-64 w-full object-cover hover:scale-110 transition duration-700 cursor-zoom-in">
+            </div>
+            <div class="overflow-hidden rounded-lg shadow-lg" data-aos="flip-left" data-aos-delay="400">
+                <img src="https://images.unsplash.com/photo-1453614512568-c4024d13c247?auto=format&fit=crop&w=500&q=80" class="h-64 w-full object-cover hover:scale-110 transition duration-700 cursor-zoom-in">
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-32 bg-[#4B3832] text-white overflow-hidden relative">
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="grid md:grid-cols-2 gap-16 items-center">
+                <div data-aos="fade-right">
+                    <h2 class="text-5xl mb-8">Kunjungi Kami</h2>
+                    <div class="space-y-8">
+                        <div class="flex items-start group">
+                            <div class="w-12 h-12 bg-forest flex items-center justify-center rounded-full mr-4 group-hover:bg-[#D7BA89] transition duration-500">
+                                <i class="fa-solid fa-location-dot text-[#D7BA89] group-hover:text-forest"></i>
+                            </div>
+                            <p class="text-lg">Jl. Hutan Pinus No. 123, <br> Bandung, Jawa Barat</p>
+                        </div>
+                        <div class="flex items-start group">
+                            <div class="w-12 h-12 bg-forest flex items-center justify-center rounded-full mr-4 group-hover:bg-[#D7BA89] transition duration-500">
+                                <i class="fa-solid fa-clock text-[#D7BA89] group-hover:text-forest"></i>
+                            </div>
+                            <div>
+                                <p class="font-bold text-[#D7BA89]">Jam Operasional:</p>
+                                <p>Senin - Jumat: 09:00 - 22:00</p>
+                                <p>Sabtu - Minggu: 08:00 - 23:00</p>
+                            </div>
+                        </div>
+                        <div class="pt-6">
+                            <a href="https://wa.me/628123456789" class="group inline-flex items-center bg-forest border-2 border-wood text-white px-8 py-4 rounded-full hover:bg-[#D7BA89] hover:text-forest transition duration-500 overflow-hidden relative">
+                                <span class="relative z-10">Hubungi via WhatsApp</span>
+                                <i class="fa-brands fa-whatsapp ml-3 relative z-10"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="rounded-3xl overflow-hidden shadow-2xl h-96 relative group" data-aos="zoom-in-left">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15843.06584218321!2d107.619122!3d-6.89148!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNsKwNTMnMjkuNCJTIDEwN8KwMzcnMDguOCJF!5e0!3m2!1sen!2sid!4v1625000000000" 
+                        width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy">
+                    </iframe>
+                    <div class="absolute inset-0 bg-forest/20 pointer-events-none group-hover:bg-transparent transition duration-700"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-12 bg-[#1B3022] text-center text-white/50 text-sm border-t border-white/5">
+        <div class="flex justify-center space-x-6 mb-6 text-xl text-[#D7BA89]">
+            <a href="#" class="hover:text-white transition transform hover:scale-125"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" class="hover:text-white transition transform hover:scale-125"><i class="fa-brands fa-facebook"></i></a>
+            <a href="#" class="hover:text-white transition transform hover:scale-125"><i class="fa-brands fa-tiktok"></i></a>
+        </div>
+        <p>© 2026 Star Coffee. Crafted with <i class="fa-solid fa-heart text-red-800 animate-pulse"></i> & Caffeine.</p>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        // Initialize AOS dengan pengaturan agar animasi muncul terus (loop)
+        AOS.init({
+            duration: 1000,
+            once: false, // PENTING: Set ke false agar animasi jalan lagi saat scroll ke atas/bawah
+            mirror: true, // Memungkinkan animasi terjadi saat elemen melewati layar (scroll naik/turun)
+            offset: 120,
+            easing: 'ease-in-out-sine'
+        });
+
+        // Navbar Scroll Effect
+        window.addEventListener('scroll', function() {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 100) {
+                navbar.classList.add('nav-scrolled', 'py-3');
+                navbar.classList.remove('py-6');
+            } else {
+                navbar.classList.remove('nav-scrolled', 'py-3');
+                navbar.classList.add('py-6');
+            }
+        });
+    </script>
+</body>
+</html>
